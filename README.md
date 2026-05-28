@@ -1,141 +1,187 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:0a0a0a&height=4&section=header"/>
+<!-- BOOT SEQUENCE HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=050505&height=8"/>
 
-<!-- Minimal wordmark header — no clipart, no shimmer -->
 <br/>
 
 ```
-███╗   ███╗███████╗     ██╗██████╗ ██╗ ██████╗ ██████╗
-████╗ ████║██╔════╝     ██║██╔══██╗██║██╔═══██╗╚════██╗
-██╔████╔██║█████╗       ██║██████╔╝██║██║   ██║ █████╔╝
-██║╚██╔╝██║██╔══╝  ██   ██║██╔══██╗██║██║   ██║██╔═══╝
-██║ ╚═╝ ██║███████╗╚█████╔╝██║  ██║██║╚██████╔╝███████╗
-╚═╝     ╚═╝╚══════╝ ╚════╝ ╚═╝  ╚═╝╚═╝ ╚═════╝ ╚══════╝
+┌─────────────────────────────────────────────────────────────────┐
+│                                                                 │
+│   MEJRI/OS  v2.0.26 — On-Chain Operations System               │
+│   Copyright (c) mejri02. All rights reserved.                  │
+│                                                                 │
+│   Initializing chain listeners...           [  OK  ]           │
+│   Loading wallet modules...                 [  OK  ]           │
+│   Mounting filesystem: /bots /scripts       [  OK  ]           │
+│   Spawning daemons: airdrop-hunter, gas     [  OK  ]           │
+│   Syncing testnets...          chains: ∞    [  OK  ]           │
+│                                                                 │
+│                    S Y S T E M   R E A D Y                     │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&pause=2000&color=00FF94&center=true&vCenter=true&width=500&lines=Software+Engineer+%2F%2F+Systems+Builder+%2F%2F+OSS+Contributor;Shipping+code+that+outlasts+the+hype.;%24+git+commit+-m+%22another+problem+solved%22" alt="Typing SVG" />
-
-<br/>
-
-[![Telegram](https://img.shields.io/badge/—%20@AirDropXDevs-000000?style=flat-square&logo=telegram&logoColor=00FF94&labelColor=000000)](https://t.me/AirDropXDevs)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/—%20mejri02-000000?style=flat-square&logo=github&logoColor=white&labelColor=000000)](https://github.com/mejri02)
-&nbsp;
-![Profile Views](https://komarev.com/ghpvc/?username=mejri02&style=flat-square&color=00FF94&labelColor=000000&label=profile+views)
-
-</div>
-
----
-
-<br/>
-
-<table>
-<tr>
-<td width="60%" valign="top">
-
-### `whoami`
-
-Builder by nature. I work at the intersection of clean architecture and practical shipping — no over-engineering, no throw-away code.
-
-Currently focused on **automation tooling**, **backend systems**, and anything that compresses the gap between idea and deployed product.
-
-I believe open source is the highest-leverage form of software contribution. If something I've built saves you an hour, the work was worth it.
-
-**Open to:** meaningful collabs, OSS contributions, and projects with actual scope.
-
-</td>
-<td width="40%" valign="top">
-
-### `runtime.config`
-
-```yaml
-handle:      mejri02
-contact:     t.me/AirDropXDevs
-mindset:     ship first, refine always
-interests:
-  - distributed systems
-  - developer tooling
-  - open source infra
-  - automation at scale
-principle:   "complexity is a cost,
-              not a feature"
-status:      always_building
-```
-
-</td>
-</tr>
-</table>
-
-<br/>
-
----
-
-### Stack
-
-<div align="center">
-
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-000?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript&logoColor=3178C6)
-![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=3776AB)
-
-**Runtime / Framework**
-
-![Node.js](https://img.shields.io/badge/Node.js-000?style=flat-square&logo=nodedotjs&logoColor=339933)
-![React](https://img.shields.io/badge/React-000?style=flat-square&logo=react&logoColor=61DAFB)
-
-**Infrastructure / Tooling**
-
-![Docker](https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker&logoColor=2496ED)
-![Linux](https://img.shields.io/badge/Linux-000?style=flat-square&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/Git-000?style=flat-square&logo=git&logoColor=F05032)
-![VS Code](https://img.shields.io/badge/VS_Code-000?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
-
-</div>
-
-<br/>
-
----
-
-### Output
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mejri02&show_icons=true&hide_border=true&bg_color=000000&title_color=00FF94&icon_color=00FF94&text_color=888888&ring_color=00FF94&border_radius=0" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=mejri02&hide_border=true&background=000000&stroke=111111&ring=00FF94&fire=00FF94&currStreakLabel=00FF94&sideNums=888888&sideLabels=444444&dates=444444&border_radius=0" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&pause=1500&color=39FF14&center=true&vCenter=true&width=580&lines=mejri02%40MEJRI-OS%3A~%24+whoami;crypto+dev+%7C+bot+builder+%7C+airdrop+hunter;mejri02%40MEJRI-OS%3A~%24+uptime;been+on-chain+since+before+it+was+cool;mejri02%40MEJRI-OS%3A~%24+_" alt="Typing SVG" />
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mejri02&hide_border=true&bg_color=000000&color=00FF94&line=1a1a1a&point=00FF94&area=true&area_color=00FF9415" />
+[![Telegram](https://img.shields.io/badge/▸_PING_mejri02-@AirDropXDevs-39FF14?style=flat-square&labelColor=0a0a0a&color=0a0a0a&logo=telegram&logoColor=39FF14)](https://t.me/AirDropXDevs)
+&nbsp;
+[![GitHub](https://img.shields.io/badge/▸_FORK_mejri02-github.com-39FF14?style=flat-square&labelColor=0a0a0a&color=0a0a0a&logo=github&logoColor=39FF14)](https://github.com/mejri02)
+&nbsp;
+![Views](https://komarev.com/ghpvc/?username=mejri02&style=flat-square&color=39FF14&labelColor=0a0a0a&label=▸+PROC+VISITS)
 
 </div>
 
-<br/>
+---
+
+```
+mejri02@MEJRI-OS:~$ ps aux | grep mejri02
+```
+
+```
+PID    PROCESS                          CPU     MEM    STATUS
+────   ──────────────────────────────   ─────   ────   ─────────────
+0001   airdrop-scanner.daemon           99%     high   RUNNING 🟢
+0002   bot-engine.service               always  lots   RUNNING 🟢
+0003   chain-monitor.sh                 spiked  med    RUNNING 🟢
+0004   wallet-rotator.py                low     low    RUNNING 🟢
+0005   gas-optimizer.js                 on      demand RUNNING 🟢
+0006   alpha-detector.daemon            ∞       ∞      RUNNING 🟢
+0007   rug-checker.service              passive always RUNNING 🟢
+0008   sleep.exe                        0%      —      NOT FOUND ❌
+```
 
 ---
 
-### Contribution map
+```
+mejri02@MEJRI-OS:~$ cat /etc/mejri02/identity.conf
+```
+
+```ini
+[identity]
+handle         = mejri02
+telegram       = t.me/AirDropXDevs
+role           = crypto dev — I build the tools others use to farm
+
+[what_i_do]
+bots           = automation that works while you sleep
+scripts        = one script that saves 1000 manual clicks
+airdrops       = early, scripted, and already claimed before you read this
+tools          = if i do it twice manually, i automate it on the third
+
+[philosophy]
+on_alpha       = by the time it's on Twitter, it's already late
+on_code        = a bot running is worth more than a plan sitting in Notion
+on_rugs        = verify the contract before you ape — always
+
+[status]
+currently      = building the next tool the community doesn't know it needs yet
+open_to        = collabs, custom scripts, airdrop tooling projects
+gm             = every day, on-chain
+```
+
+---
+
+```
+mejri02@MEJRI-OS:~$ lsmod | grep stack
+```
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
-</picture>
+
+```
+MODULE               VERSION    LOADED    ROLE IN THE CHAIN
+──────────────────   ─────────  ──────    ──────────────────────────────
+python               3.12       ✓         bots, scripts, automation core
+javascript           ES2024     ✓         dapps, frontends, web3 calls
+typescript           5.x        ✓         typed crypto tooling
+node.js              lts        ✓         bot runtimes & API bridges
+web3.py / ethers     latest     ✓         on-chain interactions
+docker               latest     ✓         isolated bot environments
+linux                kernel     ✓         where all scripts live and die
+git                  2.x        ✓         version control for the chaos
+```
+
 </div>
 
-<br/>
-
 ---
+
+```
+mejri02@MEJRI-OS:~$ iostat --github
+```
 
 <div align="center">
 
-<sub>**mejri02** · building in public · reach out anytime via [Telegram](https://t.me/AirDropXDevs)</sub>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mejri02&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=39FF14&icon_color=39FF14&text_color=666666&border_radius=0&ring_color=39FF14" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=mejri02&hide_border=true&background=0a0a0a&stroke=111&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideNums=666666&sideLabels=333333&dates=333333&border_radius=0" />
 
-<br/>
+<br/><br/>
 
-![divider](https://img.shields.io/badge/──────────────────────────────────────────────-000000?style=flat-square&labelColor=000000&color=111111)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mejri02&hide_border=true&bg_color=0a0a0a&color=39FF14&line=1c1c1c&point=39FF14&area=true&area_color=39FF1408"/>
 
+</div>
+
+---
+
+```
+mejri02@MEJRI-OS:~$ tail -f /var/log/mejri02/onchain.log
+```
+
+```
+[BLOCK #00001]  ▸ sent first on-chain tx — paid $40 gas for a $2 swap. no regrets.
+[BLOCK #00892]  ▸ wrote first bot — it worked at 2am, crashed at 9am. fixed by 9:05am.
+[BLOCK #04471]  ▸ automated an airdrop claim before the UI even launched. felt good.
+[BLOCK #11203]  ▸ saved someone 3 days of manual work with a 40-line script.
+[BLOCK #19887]  ▸ caught a rug 10 minutes before it happened — contract don't lie.
+[BLOCK #28340]  ▸ shipped a tool the community actually used. that's the whole point.
+[BLOCK #33901]  ▸ still here. still building. still on-chain.
+[BLOCK #??????]  ▸ next drop loading... stand by. 👀
+```
+
+---
+
+```
+mejri02@MEJRI-OS:~$ netstat --connect
+```
+
+```
+PROTOCOL   HANDLE            ADDRESS                      STATUS
+────────   ───────────────   ──────────────────────────   ──────────
+TELEGRAM   @AirDropXDevs     https://t.me/AirDropXDevs   OPEN 🟢
+GITHUB     mejri02           https://github.com/mejri02   OPEN 🟢
+```
+
+<div align="center">
+
+### ▸ Reach out — I don't bite
+
+<a href="https://t.me/AirDropXDevs">
+  <img src="https://img.shields.io/badge/Telegram-@AirDropXDevs-39FF14?style=for-the-badge&logo=telegram&logoColor=39FF14&labelColor=0a0a0a&color=0a0a0a"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/mejri02">
+  <img src="https://img.shields.io/badge/GitHub-mejri02-39FF14?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=0a0a0a&color=0a0a0a"/>
+</a>
+
+</div>
+
+---
+
+```
+mejri02@MEJRI-OS:~$ shutdown --message
+```
+
+```
+> "The airdrop won't farm itself.
+>  Good thing I wrote something that does."
+>                          — mejri02
+```
+
+```
+mejri02@MEJRI-OS:~$ █
+```
+
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=050505&height=8"/>
 </div>
